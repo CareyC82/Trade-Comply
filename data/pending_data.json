@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T01:15:05.284Z",
+  "updated_at": "2026-11-28T23:27:27.519Z",
   "items": [
     {
       "intercepted_at": "2026-09-10T20:34:31.606Z",
@@ -5205,6 +5205,61 @@
         "source_url": "https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-firearms-rule-restoring-common-sense-export-controls-civilian",
         "pipeline_source": "bis",
         "fetched_at": "2026-11-28T01:15:00.235971+00:00"
+      }
+    },
+    {
+      "intercepted_at": "2026-11-28T23:27:27.519Z",
+      "source": "global-compliance-pipeline",
+      "meta": {
+        "from": "python-guardrail-report"
+      },
+      "kind": "risk_signal",
+      "reasons": [
+        "hs_code is missing or invalid"
+      ],
+      "raw": {
+        "hs_code": "9302.00 / 9303.20 / 9303.30",
+        "direction": "export",
+        "country": "US",
+        "risk_level": "Medium",
+        "source": "US BIS - Department of Commerce Rescinds Biden-Era Firearms Rule, Restoring Common Sense to Export Controls on Civilian Firearms",
+        "content_en": "BIS has rescinded the Biden-era firearms export rule, easing licensing and classification treatment for civilian firearms and ammunition under the Export Administration Regulations. Exporters of civilian firearms, parts, and ammunition to the US market should re-verify ECCN classification and license exceptions, align 10-digit HTS lines with Section 301 exposure, and maintain restricted-party and end-use screening. Note that this relief applies to civilian items only; military items remain under ITAR/USML and dual-use controls still apply to certain components.",
+        "content_zh": "美国商务部工业与安全局（BIS）撤销了拜登时期的枪支出口规则，放宽了民用枪支及弹药在《出口管理条例》下的许可与分类处理。向美国市场出口民用枪支、零部件及弹药的企业应重新核实ECCN分类与许可例外，将10位HTS编码与301关税风险对齐，并持续开展受限方与最终用途筛查。需注意该放宽仅适用于民用物项，军用物项仍受ITAR/USML管制，部分零部件仍适用两用物项管控。",
+        "checklist": [
+          {
+            "phase": "技术核查",
+            "task": "Re-verify ECCN classification",
+            "desc": "Confirm whether civilian firearms, parts, and ammunition now fall outside controlled ECCNs or qualify for new license exceptions under the rescinded rule; document classification rationale."
+          },
+          {
+            "phase": "技术核查",
+            "task": "Separate civilian vs. military scope",
+            "desc": "Screen each SKU against USML Categories I-III to confirm it is genuinely civilian; military-grade items remain under ITAR and require DDTC authorization."
+          },
+          {
+            "phase": "单证准备",
+            "task": "HTS and Section 301 alignment",
+            "desc": "Map 10-digit HTS lines (e.g., 9302, 9303) against Section 301 lists and additional duties; retain country-of-origin and value build-up documentation."
+          },
+          {
+            "phase": "单证准备",
+            "task": "BIS / Entity List screening pack",
+            "desc": "Run restricted-party and end-user screening; retain end-use statements and license exception records for each shipment."
+          },
+          {
+            "phase": "单证准备",
+            "task": "FCC and product conformity where applicable",
+            "desc": "For electronic sights, optics, or accessories with RF components, confirm FCC Part 15/18 conformity and supplier FCC IDs before US entry."
+          },
+          {
+            "phase": "环保注册",
+            "task": "REACH/RoHS and material declarations",
+            "desc": "Obtain material and substance declarations for coatings, primers, and electronic components to support US customs and downstream compliance queries."
+          }
+        ],
+        "source_url": "https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-firearms-rule-restoring-common-sense-export-controls-civilian",
+        "pipeline_source": "bis",
+        "fetched_at": "2026-11-28T23:27:23.629494+00:00"
       }
     }
   ]
