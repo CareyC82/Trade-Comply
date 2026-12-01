@@ -146,3 +146,27 @@ Best,
 Carey
 
 Status: not sent; no group joined, no members contacted. Prefer this one-time permission request over posting first and apologizing later.
+
+## Updated Dec. 1 — Seller Circles Across America, permission inquiry only
+
+The current official listing shows a nationwide virtual Seller Circles session on Dec. 14, 8–10 p.m. Eastern (Dec. 15, 9–11 a.m. Beijing), hosted by chapter leader Valerie Wright. Its stated theme is year-end seller learnings and goals, so a product pitch is not appropriate for that agenda. eBay's community rules say third-party representatives must receive approval before posting. Ask only whether Carey may attend as a listener and whether a later short educational segment on exact product/model evidence would fit. Do not post in the event or share a TraceWize link without approval.
+
+Source: https://community.ebay.com/events/details/ebay-atlanta-ebay-success-network-presents-the-holiday-hustle-jingle-all-the-way-to-2027-seller-circles-across-america/cohost-sunshine-skyway-seller-circle/ ; community rule: https://community.ebay.com/forum/about-the-community-57910/topic/community-guidelines-466754/ .
+
+**Draft message to organizer — not sent**
+
+Hi Valerie,
+
+I’m Carey Chen, founder of TraceWize, an early-stage product-and-market pre-screen for small electronics sellers. I saw the Dec. 14 Seller Circles Across America event and understand its focus is year-end seller learnings and 2027 goals. I also read eBay’s community guidance for third-party representatives, so I won’t post or promote anything without approval.
+
+Would it be appropriate for me to attend as a listener? Separately, if you think it would be useful for a future session, I could offer a short, no-cost educational walkthrough on matching a product’s exact model and FCC ID to a marketplace listing. It would be practical and source-led, not a sales pitch; I’d only mention or link TraceWize if you explicitly approved it.
+
+If neither is a fit, no problem. Thank you for considering it.
+
+Carey Chen  
+Founder, TraceWize  
+https://tracewize.com/can-i-sell-it.html  
+Business Address: #1K, Building C4, Yongcuihaoyuan, Guiwei Road, Luohu District, Shenzhen, China, 518000.  
+If you’d prefer no further marketing emails from TraceWize, reply and let me know.
+
+Status: draft only; no RSVP or organizer message submitted.
