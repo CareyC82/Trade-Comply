@@ -24,6 +24,24 @@ I’m looking for three independent online sellers with a Bluetooth- or Wi-Fi-en
 
 #FCC #ConsumerElectronics #Ecommerce
 
+## Shorter mobile-first version
+
+An FCC ID in the database does not, by itself, prove that it belongs to the exact product in your listing.
+
+Before you reuse one, match it to the device/version using the product label, packaging, manual, or manufacturer documentation. If the product uses a certified radio module, confirm the specific host-device conditions with the manufacturer.
+
+On eBay, an FCC ID request applies to selected listings—not automatically every listing. The separate June 1, 2027 display requirement has scope and exclusions, so check the rule that applies to your listing.
+
+TraceWize is an early-stage product/route pre-screen. It helps organize questions and evidence gaps; it does not certify a product or replace a qualified specialist.
+
+I’m looking for three independent online sellers with a Bluetooth- or Wi-Fi-enabled consumer product to try it for about 15 minutes. No purchase or confidential files—just candid feedback. Interested? Message me.
+
+eBay guidance: https://www.ebay.com/sellercenter/resources/fcc-id  
+FCC rule: https://www.govinfo.gov/content/pkg/FR-2026-09-11/html/2026-18535.htm  
+Try the pre-screen: https://tracewize.com/can-i-sell-it.html
+
+Suggested for today's post: use this shorter version if the live feed has no duplicate. It keeps one practical point, bounds the platform rule, states TraceWize's limits, and makes a specific no-cost pilot ask. Carey still publishes manually.
+
 ## Accuracy notes
 
 - eBay's page is first-party guidance for eBay listings, not every marketplace.

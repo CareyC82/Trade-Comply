@@ -28,6 +28,65 @@ Purpose: identify a small number of public, relevant U.S. electronics businesses
 - Sources: https://www.retechnocharge.store/pages/about-us and https://www.retechnocharge.store/pages/contact-us (checked 2026-12-01).
 - Status: research only; no message sent. Prefer a clearly designated press/supplier inquiry path if contacted.
 
+## Candidate: Anything Speaker
+
+- Public evidence: its own About page says it is a family-owned company, launched on Amazon at the end of 2022, and sells a mini Bluetooth speaker. Its public Amazon seller page is linked from the About page. LinkedIn lists the business as one employee, based in Sheridan, Wyoming. The official contact page lists `help@anythingspeaker.com` and `(contact@anythingspeaker.com)`; because the first is a support route, prefer the explicitly listed `contact@anythingspeaker.com` alternate if Carey chooses to contact them.
+- Fit: unusually close to the early-stage independent online seller / Bluetooth device usability-test profile. This is a product/channel fit only; it does not prove China sourcing, U.S. importer status, or a current compliance problem.
+- Sources: https://anythingspeaker.com/pages/about-us ; https://anythingspeaker.com/pages/contact ; https://www.linkedin.com/company/anythingspeaker (checked 2026-12-01).
+- Status: qualified research candidate; no message sent.
+
+### Tailored pilot invitation — draft only
+
+To: contact@anythingspeaker.com
+
+Subject: 15-minute feedback on a Bluetooth-product pre-screen?
+
+Hi Anything Speaker team,
+
+I’m Carey Chen, founder of TraceWize. I’m reaching out to invite you to try my early-stage commercial product and share feedback. I saw that Anything Speaker launched on Amazon in 2022 with a mini Bluetooth speaker. I’m testing whether an early product-and-destination pre-screen helps smaller online sellers organize product facts and questions before deciding what to confirm with a supplier or specialist; I’m not assuming where your product is made or how you handle compliance.
+
+Would someone who works with the product listing or market expansion be open to a 15-minute usability test? I’d ask you to try one example and tell me what is unclear or missing. No purchase, preparation, supplier details, or confidential files are needed, and I won’t publish your feedback or company details without permission.
+
+If this isn’t relevant, no reply is needed. If you’d prefer no further outreach from TraceWize, just reply and let me know.
+
+Carey Chen  
+Founder, TraceWize  
+Global Trade Compliance Pre-Screening  
+https://tracewize.com · https://www.linkedin.com/in/carey-chen-075310417  
+Business Address: #1K, Building C4, Yongcuihaoyuan, Guiwei Road, Luohu District, Shenzhen, China, 518000.
+
+No email sent. Before sending, confirm recipient channel and use the approved commercial-invitation disclosure, truthful subject/from details, address, and working opt-out route.
+
+## Candidate: Headii / Dollar Judge Inc.
+
+- Public evidence: Headii's official site describes an open-ear smart-headphone / wearable product and identifies the operator as Dollar Judge Inc. in Spokane, Washington. Its official contact page explicitly accepts press, media, qualified partner-review and business-opportunity inquiries at `support@headii.com`. The operator's public profile says it was established in 2025 and has 1–10 employees; a public FCC equipment authorization record exists for Headii hardware. The product appears to be in a planned launch phase, so the timing may suit a pre-market workflow test.
+- Fit: small U.S. hardware brand, Bluetooth-connected product, and an official business/partnership contact route. It is a better prospect than a general consumer-electronics support inbox.
+- Limits: do not assume the product is imported from China, that this company is the importer of record, or that it has a current compliance gap. The public site says market and some model/version coverage will be confirmed before launch; treat any regulatory specifics as unknown unless the company shares them.
+- Sources: https://headii.com/about ; https://dollarjudge.com/contact ; https://dollarjudge.com/about ; https://headii.com/security-updates (checked 2026-12-01).
+- Status: qualified pilot candidate; no message sent.
+
+### Tailored business/partner invitation — draft only
+
+To: support@headii.com (official contact page lists business-opportunity and qualified-partner inquiries)
+
+Subject: Short product-pre-screen usability test for Headii?
+
+Hi Headii team,
+
+I’m Carey Chen, founder of TraceWize. I’m reaching out to invite you to try my early-stage commercial product and share feedback. I saw Headii’s public materials describe an open-ear smart-headphone product and identify Dollar Judge Inc. as its operator. TraceWize is an early product-and-destination pre-screen that helps organize device facts, route questions, possible evidence gaps, and what to confirm with suppliers or specialists. I’m not assuming where Headii is made or who handles its market-access work.
+
+Would someone involved in product or launch operations be open to a 15-minute usability test using a fictional example? I’m looking for candid feedback on whether the questions and next steps are clear—not company, supplier, or confidential product information. There is no purchase or preparation required, and I won’t publish any feedback or company details without permission.
+
+If this is not relevant, no reply is needed. If you’d prefer no further outreach from TraceWize, just reply and let me know.
+
+Carey Chen  
+Founder, TraceWize  
+Global Trade Compliance Pre-Screening  
+https://tracewize.com · https://www.linkedin.com/in/carey-chen-075310417  
+Business Address: #1K, Building C4, Yongcuihaoyuan, Guiwei Road, Luohu District, Shenzhen, China, 518000.
+
+Draft only; no email sent.
+
 ## Candidate: Budsbyte
 
 - Public evidence: describes itself as an independent Brooklyn-based electronics shop serving U.S. customers, with audio devices, chargers, and phone accessories. Its contact page publishes a general support email.
