@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-22T23:41:08.102Z",
-  "source_change_count": 18,
+  "generated_at": "2026-11-30T00:31:59.303Z",
+  "source_change_count": 17,
   "impacts": [
     {
       "id": "fda",
@@ -1066,7 +1066,7 @@
       "candidate_hs": [],
       "affected_routes": [],
       "effective_date": "2026-10-13",
-      "effective_timing": "Effective for 40 day(s)",
+      "effective_timing": "Effective for 48 day(s)",
       "conclusion_delta": {
         "status": "unchanged_pending_rule_review",
         "before": [],
@@ -1249,7 +1249,7 @@
         "Any maintained origin -> EU"
       ],
       "effective_date": "2027-02-18",
-      "effective_timing": "88 day(s) until effective",
+      "effective_timing": "80 day(s) until effective",
       "conclusion_delta": {
         "status": "unchanged_pending_rule_review",
         "before": [
@@ -1395,81 +1395,6 @@
         "after": [
           "conditional",
           "high_risk"
-        ],
-        "explanation": "Evidence capture alone does not change user conclusions. A separate reviewed rule update and regression run is required."
-      },
-      "auto_publish": false
-    },
-    {
-      "id": "sgIoTSecurity",
-      "type": "content_changed",
-      "detected_at": "2026-10-25T20:59:41.714Z",
-      "review_status": "pending_review",
-      "markets": [
-        "SG"
-      ],
-      "products": [
-        {
-          "id": "wifi_router",
-          "label": "Wi-Fi router",
-          "market": "SG",
-          "candidate_hs": [
-            "8517.62"
-          ],
-          "route": "Any maintained origin -> SG",
-          "requirement_ids": [
-            "sg_iot_security"
-          ],
-          "current_conclusion": "conditional",
-          "current_conclusion_label": "Conditional — evidence required"
-        },
-        {
-          "id": "tablet",
-          "label": "Tablet computer",
-          "market": "SG",
-          "candidate_hs": [
-            "8471.30"
-          ],
-          "route": "Any maintained origin -> SG",
-          "requirement_ids": [
-            "sg_iot_security"
-          ],
-          "current_conclusion": "conditional",
-          "current_conclusion_label": "Conditional — evidence required"
-        },
-        {
-          "id": "e_reader",
-          "label": "E-reader",
-          "market": "SG",
-          "candidate_hs": [
-            "8471.30",
-            "8543.70"
-          ],
-          "route": "Any maintained origin -> SG",
-          "requirement_ids": [
-            "sg_iot_security"
-          ],
-          "current_conclusion": "conditional",
-          "current_conclusion_label": "Conditional — evidence required"
-        }
-      ],
-      "candidate_hs": [
-        "8517.62",
-        "8471.30",
-        "8543.70"
-      ],
-      "affected_routes": [
-        "Any maintained origin -> SG"
-      ],
-      "effective_date": null,
-      "effective_timing": "Effective date requires official confirmation",
-      "conclusion_delta": {
-        "status": "unchanged_pending_rule_review",
-        "before": [
-          "conditional"
-        ],
-        "after": [
-          "conditional"
         ],
         "explanation": "Evidence capture alone does not change user conclusions. A separate reviewed rule update and regression run is required."
       },
@@ -1873,7 +1798,7 @@
         "Any maintained origin -> EU"
       ],
       "effective_date": "2025-08-01",
-      "effective_timing": "Effective for 478 day(s)",
+      "effective_timing": "Effective for 486 day(s)",
       "conclusion_delta": {
         "status": "unchanged_pending_rule_review",
         "before": [
@@ -1987,44 +1912,6 @@
       "auto_publish": false
     },
     {
-      "id": "fccMarketplace2026",
-      "type": "content_changed",
-      "detected_at": "2026-11-22T23:41:08.102Z",
-      "review_status": "pending_review",
-      "markets": [],
-      "products": [],
-      "candidate_hs": [],
-      "affected_routes": [],
-      "effective_date": "2026-10-13",
-      "effective_timing": "Effective for 40 day(s)",
-      "conclusion_delta": {
-        "status": "unchanged_pending_rule_review",
-        "before": [],
-        "after": [],
-        "explanation": "Evidence capture alone does not change user conclusions. A separate reviewed rule update and regression run is required."
-      },
-      "auto_publish": false
-    },
-    {
-      "id": "auButtonBattery",
-      "type": "content_changed",
-      "detected_at": "2026-11-22T23:41:08.102Z",
-      "review_status": "pending_review",
-      "markets": [],
-      "products": [],
-      "candidate_hs": [],
-      "affected_routes": [],
-      "effective_date": null,
-      "effective_timing": "Effective date requires official confirmation",
-      "conclusion_delta": {
-        "status": "unchanged_pending_rule_review",
-        "before": [],
-        "after": [],
-        "explanation": "Evidence capture alone does not change user conclusions. A separate reviewed rule update and regression run is required."
-      },
-      "auto_publish": false
-    },
-    {
       "id": "nzLithiumTransport",
       "type": "content_changed",
       "detected_at": "2026-11-22T23:41:08.102Z",
@@ -2039,6 +1926,100 @@
         "status": "unchanged_pending_rule_review",
         "before": [],
         "after": [],
+        "explanation": "Evidence capture alone does not change user conclusions. A separate reviewed rule update and regression run is required."
+      },
+      "auto_publish": false
+    },
+    {
+      "id": "fccMarketplace2026",
+      "type": "content_changed",
+      "detected_at": "2026-11-30T00:31:59.303Z",
+      "review_status": "pending_review",
+      "markets": [],
+      "products": [],
+      "candidate_hs": [],
+      "affected_routes": [],
+      "effective_date": "2026-10-13",
+      "effective_timing": "Effective for 48 day(s)",
+      "conclusion_delta": {
+        "status": "unchanged_pending_rule_review",
+        "before": [],
+        "after": [],
+        "explanation": "Evidence capture alone does not change user conclusions. A separate reviewed rule update and regression run is required."
+      },
+      "auto_publish": false
+    },
+    {
+      "id": "sgIoTSecurity",
+      "type": "content_changed",
+      "detected_at": "2026-11-30T00:31:59.303Z",
+      "review_status": "pending_review",
+      "markets": [
+        "SG"
+      ],
+      "products": [
+        {
+          "id": "wifi_router",
+          "label": "Wi-Fi router",
+          "market": "SG",
+          "candidate_hs": [
+            "8517.62"
+          ],
+          "route": "Any maintained origin -> SG",
+          "requirement_ids": [
+            "sg_iot_security"
+          ],
+          "current_conclusion": "conditional",
+          "current_conclusion_label": "Conditional — evidence required"
+        },
+        {
+          "id": "tablet",
+          "label": "Tablet computer",
+          "market": "SG",
+          "candidate_hs": [
+            "8471.30"
+          ],
+          "route": "Any maintained origin -> SG",
+          "requirement_ids": [
+            "sg_iot_security"
+          ],
+          "current_conclusion": "conditional",
+          "current_conclusion_label": "Conditional — evidence required"
+        },
+        {
+          "id": "e_reader",
+          "label": "E-reader",
+          "market": "SG",
+          "candidate_hs": [
+            "8471.30",
+            "8543.70"
+          ],
+          "route": "Any maintained origin -> SG",
+          "requirement_ids": [
+            "sg_iot_security"
+          ],
+          "current_conclusion": "conditional",
+          "current_conclusion_label": "Conditional — evidence required"
+        }
+      ],
+      "candidate_hs": [
+        "8517.62",
+        "8471.30",
+        "8543.70"
+      ],
+      "affected_routes": [
+        "Any maintained origin -> SG"
+      ],
+      "effective_date": null,
+      "effective_timing": "Effective date requires official confirmation",
+      "conclusion_delta": {
+        "status": "unchanged_pending_rule_review",
+        "before": [
+          "conditional"
+        ],
+        "after": [
+          "conditional"
+        ],
         "explanation": "Evidence capture alone does not change user conclusions. A separate reviewed rule update and regression run is required."
       },
       "auto_publish": false
