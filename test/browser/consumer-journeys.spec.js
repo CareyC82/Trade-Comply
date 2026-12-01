@@ -9,6 +9,23 @@ async function submitProduct(page, description) {
     await expect(page.locator('#sell-result')).toBeVisible();
 }
 
+test('fictional sample opens without submitting or overwriting product and route inputs', async ({ page }) => {
+    await page.goto('/can-i-sell-it.html');
+    const description = page.getByLabel('Product name or short description');
+    const market = page.getByLabel('Target market');
+    await description.fill('My wired keyboard');
+    await market.selectOption('EU');
+    const preview = page.locator('#sell-sample-result');
+    await expect(preview.getByText('Fictional example:')).toBeHidden();
+    await preview.getByText('See a sample result').click();
+    await expect(preview.getByText('Fictional example:')).toBeVisible();
+    await expect(preview).toContainText('Ask your supplier for');
+    await expect(preview).toContainText('Confirm before shipping');
+    await expect(description).toHaveValue('My wired keyboard');
+    await expect(market).toHaveValue('EU');
+    await expect(page.locator('#sell-result')).toBeHidden();
+});
+
 test('national tariff fields follow the selected market without making the page look Australia-only', async ({ page }) => {
     await page.goto('/can-i-sell-it.html');
     await expect(page.locator('#sell-exact-hs-single-field')).toBeVisible();
