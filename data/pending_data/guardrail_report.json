@@ -1,6 +1,52 @@
 {
-  "pipeline_run": "2026-12-02T14:56:50.032647+00:00",
-  "passed_count": 7,
-  "intercepted_count": 0,
-  "intercepted": []
+  "pipeline_run": "2026-12-03T19:22:51.428650+00:00",
+  "passed_count": 6,
+  "intercepted_count": 1,
+  "intercepted": [
+    {
+      "kind": "risk_signal",
+      "reasons": [
+        "hs_code is missing or invalid"
+      ],
+      "raw": {
+        "hs_code": "9302.00 / 9303.20 / 9303.30",
+        "direction": "export",
+        "country": "US",
+        "risk_level": "Medium",
+        "source": "US BIS - Department of Commerce Rescinds Biden-Era Firearms Rule, Restoring Common Sense to Export Controls on Civilian Firearms",
+        "content_en": "BIS has rescinded the Biden-era firearms export rule, easing licensing and classification treatment for civilian firearms and related items under the Export Administration Regulations. Exporters of civilian firearms, ammunition components, and related optics/accessories should re-verify ECCN classification and license requirements, as items previously moved to stricter controls may now fall under more permissive treatment. Confirm US HTS alignment for customs, screen against BIS Entity List and restricted parties, and retain end-use/end-user documentation. Note that Section 301 tariffs and other import-side duties remain separate from export control relief.",
+        "content_zh": "美国商务部工业与安全局（BIS）撤销了拜登时期的枪支出口规则，放宽了民用枪支及相关物项在《出口管理条例》下的许可与分类处理。民用枪支、弹药部件及相关光学/配件出口商应重新核实ECCN分类和许可要求，此前被收紧管制的物项可能适用更宽松待遇。需确认美国HTS编码一致性，筛查BIS实体清单及受限方，并保留最终用途/最终用户文件。注意301关税及其他进口环节税费与出口管制放宽是两回事。",
+        "checklist": [
+          {
+            "phase": "技术核查",
+            "task": "Re-verify ECCN classification",
+            "desc": "Re-classify civilian firearms, ammunition components, and accessories under the revised EAR treatment; confirm whether items previously controlled now qualify for License Exception or NLR."
+          },
+          {
+            "phase": "技术核查",
+            "task": "BIS Entity List & restricted party screening",
+            "desc": "Screen all consignees, intermediaries, and end users against the BIS Entity List, SDN, and denied persons lists; document results before shipment."
+          },
+          {
+            "phase": "单证准备",
+            "task": "US HTS & Section 301 alignment",
+            "desc": "Map the 10-digit HTS line for firearms/parts, confirm country of origin, and assess Section 301 additional duty exposure separately from export control status."
+          },
+          {
+            "phase": "单证准备",
+            "task": "End-use / end-user statement",
+            "desc": "Obtain and retain non-transfer and end-use certificates for civilian firearms shipments; keep records per EAR recordkeeping requirements."
+          },
+          {
+            "phase": "单证准备",
+            "task": "License determination record",
+            "desc": "Document the license determination (NLR, exception, or license) and retain classification rationale to support audit and customs review."
+          }
+        ],
+        "source_url": "https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-firearms-rule-restoring-common-sense-export-controls-civilian",
+        "pipeline_source": "bis",
+        "fetched_at": "2026-12-03T19:22:47.803782+00:00"
+      }
+    }
+  ]
 }
