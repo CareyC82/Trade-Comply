@@ -12,6 +12,10 @@ function renderResults(query, tags, cases, precheckSelections = [], matchMeta = 
     cases = viewModel.cases;
 
     mountResultSummary(document.querySelector('.result-summary p'), viewModel.resultSummary);
+    const polysiliconNote = document.getElementById('us-polysilicon-scope-note');
+    if (polysiliconNote) {
+        polysiliconNote.hidden = !shouldShowUsPolysiliconNote(query, viewModel.renderContext?.routeContext);
+    }
 
     if (typeof renderCountryContextBanner === 'function') {
         renderCountryContextBanner(
@@ -180,6 +184,11 @@ function mountOpportunityTeaser(container, query, routeContext) {
     loadOpportunityTeaserData().then(({ dutyRates, priorityMatrix, ruleTags }) => {
         render(opportunity.buildOpportunityInsights({ product: query, from, to, focus, dutyRates, priorityMatrix, ruleTags }));
     });
+}
+
+function shouldShowUsPolysiliconNote(query, route = {}) {
+    return route?.to === 'US' && route.focus !== 'export'
+        && /\b(?:poly[\s-]?silicon|solar (?:cells?|modules?|panels?)|photovoltaic|pv (?:cells?|modules?|panels?))\b/i.test(query);
 }
 
 if (typeof globalThis !== 'undefined') {

@@ -1,5 +1,20 @@
 'use strict';
 
+require('node:test')('polysilicon scope note is limited to US import results for relevant products', () => {
+    const context = {};
+    require('node:vm').runInNewContext(require('node:fs').readFileSync(
+        require('node:path').join(__dirname, '../js/render-results.js'), 'utf8'
+    ), context);
+    const show = context.shouldShowUsPolysiliconNote;
+    require('node:assert/strict').deepEqual([
+        show('PV modules', { to: 'US', focus: 'import' }),
+        show('polysilicon', { to: 'US', focus: 'export' }),
+        show('solar cells', { to: 'AU' }),
+        show('solar inverter', { to: 'US' }),
+        show('polysilicon')
+    ], [true, false, false, false, false]);
+});
+
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
