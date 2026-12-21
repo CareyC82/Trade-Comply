@@ -50,9 +50,22 @@ test('supported product shows a preliminary result and channel-specific copy', a
     await expect(page.locator('#sell-summary-platform')).toHaveText('TikTok Shop');
     await expect(page.locator('#sell-channel-gate-reason')).toContainText('TikTok Shop');
     await expect(page.locator('#sell-channel-gate-reason')).not.toHaveText(amazonReason);
-    await expect(page.locator('.sell-action-summary')).toContainText('Purchase decision:');
-    await expect(page.locator('.sell-action-summary')).toContainText('Supplier evidence:');
-    await expect(page.locator('.sell-action-summary')).toContainText('Next step:');
+    const actionCard = page.locator('#sell-result > :first-child');
+    await expect(actionCard.getByRole('heading', { name: 'Three things to do before you ship', exact: true })).toBeVisible();
+    const steps = actionCard.getByRole('listitem');
+    await expect(steps).toHaveCount(3);
+    const expected = [
+        ['Supplier or manufacturer:', 'View supplier checklist', 'sell-supplier-request'],
+        ['Seller account or marketplace support:', 'View channel checks', 'sell-channel-decision'],
+        ['Importer, customs broker or declarant:', 'View declarant handoff', 'sell-declarant-handoff']
+    ];
+    for (const [index, [owner, label, target]] of expected.entries()) {
+        await expect(steps.nth(index)).toContainText(owner);
+        await expect(steps.nth(index).getByRole('link', { name: label, exact: true })).toHaveAttribute('href', `#${target}`);
+        await expect(page.locator(`#${target}`)).toBeVisible();
+    }
+    await expect(actionCard).toContainText('Purchase decision:');
+    await expect(actionCard).toContainText('Next step:');
 });
 
 test('explicitly not designed for children does not trigger a specialist gate', async ({ page }) => {
