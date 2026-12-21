@@ -669,6 +669,15 @@ function bootstrapCanISellItPage() {
         const platformOptions = ['Amazon', 'TikTok Shop', 'Shopify / own store', 'Other marketplace']
             .map((platform) => `<option ${platform === currentInput.platform ? 'selected' : ''}>${escapeHtml(platform)}</option>`).join('');
         result.innerHTML = `
+            <section class="sell-result-panel sell-action-summary" aria-labelledby="sell-action-summary-title">
+                <h2 id="sell-action-summary-title">Three things to do before you ship</h2>
+                <ol class="sell-action-list">
+                    <li><strong>Supplier or manufacturer:</strong> ${escapeHtml(supplierRequest.complete ? supplierRequest.message || 'Keep the evidence with your exact-model purchase record.' : actionPlan.supplier)} <a href="#sell-supplier-request">View supplier checklist</a></li>
+                    <li><strong>Seller account or marketplace support:</strong> Check the current channel’s requirements for your exact listing. <a href="#sell-channel-decision">View channel checks</a></li>
+                    <li><strong>Importer, customs broker or declarant:</strong> ${escapeHtml(declarantHandoff.items.length ? 'Confirm the filing facts and documents in the handoff before shipping.' : 'Confirm the actual filing route if you are importing; this screen did not generate an additional handoff checklist.')} <a href="#sell-declarant-handoff">View declarant handoff</a></li>
+                </ol>
+                <p class="sell-panel-note"><strong>Purchase decision:</strong> ${escapeHtml(actionPlan.purchase)} <strong>Next step:</strong> ${escapeHtml(actionPlan.next)}</p>
+            </section>
             <section class="sell-core-decisions" aria-label="Core assessment answers">
                 <article class="sell-core-decision sell-core-decision--${escapeHtml(sellerConclusion.code)}">
                     <span>Preliminary market-access result</span>
@@ -700,24 +709,16 @@ function bootstrapCanISellItPage() {
             ${transactionPanel}
             ${multiMarketPanel}
             ${anzPanel}
-            <section class="sell-result-panel sell-action-summary" aria-label="Your next three actions">
-                <h2>Your next three actions</h2>
-                <ol class="sell-action-list">
-                    <li><strong>Purchase decision:</strong> ${escapeHtml(actionPlan.purchase)}</li>
-                    <li><strong>Supplier evidence:</strong> ${escapeHtml(actionPlan.supplier)}</li>
-                    <li><strong>Next step:</strong> ${escapeHtml(actionPlan.next)}</li>
-                </ol>
-            </section>
             <section class="sell-product-guidance"><span>What matters for this product?</span><h2>${escapeHtml(guidance.risk)}</h2><p><strong>Ask the supplier:</strong> ${escapeHtml(guidance.supplier)}</p></section>
             <section class="sell-decision-trace"><span>Why this result</span><ol>${assessment.decisionTrace.map((step) => `<li>${escapeHtml(step)}</li>`).join('')}</ol></section>
-            <section class="sell-supplier-request ${supplierRequest.complete ? 'sell-supplier-request--complete' : ''}">
+            <section id="sell-supplier-request" class="sell-supplier-request ${supplierRequest.complete ? 'sell-supplier-request--complete' : ''}">
                 <div><span>What documents should I ask the supplier for?</span><h2>${supplierRequest.complete ? 'No document follow-up identified' : `${supplierRequest.items.length} document request${supplierRequest.items.length === 1 ? '' : 's'} ready to send`}</h2><p>${supplierRequest.complete ? 'Keep the files with the exact-model purchase record.' : 'Use Improve accuracy below when the supplier replies.'}</p></div>
                 ${supplierRequestItems}
                 <button type="button" id="sell-copy-supplier-request">${supplierRequest.complete ? 'Copy confirmation request' : 'Copy supplier request'}</button>
                 <button type="button" id="sell-download-supplier-request">Download supplier request</button>
                 <p id="sell-copy-status" class="sell-copy-status" aria-live="polite"></p>
             </section>
-            <section class="sell-declarant-handoff ${declarantHandoff.complete ? 'sell-declarant-handoff--complete' : ''}">
+            <section id="sell-declarant-handoff" class="sell-declarant-handoff ${declarantHandoff.complete ? 'sell-declarant-handoff--complete' : ''}">
                 <div><span>What should I hand to the importer, broker or declarant?</span><h2>${declarantHandoff.complete ? 'No additional route pack triggered' : `${declarantHandoff.items.length} filing fact${declarantHandoff.items.length === 1 ? '' : 's'} or document${declarantHandoff.items.length === 1 ? '' : 's'} to confirm`}</h2><p>This pack is separate from the supplier request. The filing party must confirm it before submission.</p></div>
                 ${declarantHandoffItems}
                 <button type="button" id="sell-copy-declarant-handoff">Copy declarant handoff</button>

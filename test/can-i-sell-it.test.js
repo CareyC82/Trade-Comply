@@ -893,11 +893,15 @@ test('seller action plan gives a purchase decision, supplier request and immedia
 
 test('result page exposes the three actionable seller answers before technical details', () => {
     const script = fs.readFileSync(path.join(__dirname, '..', 'js', 'can-i-sell-it-page.js'), 'utf8');
-    assert.match(script, /Your next three actions/);
+    assert.match(script, /Three things to do before you ship/);
     assert.match(script, /Purchase decision:/);
-    assert.match(script, /Supplier evidence:/);
+    assert.match(script, /Supplier or manufacturer:/);
     assert.match(script, /Next step:/);
-    assert.ok(script.indexOf('Your next three actions') < script.indexOf('Technical details, official sources'));
+    for (const id of ['sell-supplier-request', 'sell-channel-decision', 'sell-declarant-handoff']) {
+        assert.ok(script.includes(`href="#${id}"`));
+        assert.ok(script.includes(`id="${id}"`));
+    }
+    assert.ok(script.indexOf('Three things to do before you ship') < script.indexOf('Core assessment answers'));
 });
 
 test('negative wired and battery descriptions do not trigger radio or lithium controls', () => {
