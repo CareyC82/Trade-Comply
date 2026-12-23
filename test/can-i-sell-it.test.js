@@ -470,6 +470,8 @@ test('US route separates current CPSC filing from future foreign IOR transition'
     assert.match(cpsc.reason, /Ask your customs broker or carrier.*requires formal entry or qualifies for the optional Entry Type 13 test/);
     assert.equal(ior.requirementClass, 'future');
     assert.match(ior.reason, /5 January 2027/);
+    assert.match(ior.reason, /Before shipping, ask your carrier or customs broker/);
+    assert.match(ior.reason, /Do not wait for an IOR form in Seller Central/);
 });
 
 test('Australia smart-device screen uses manufacture date and NZ calculates low-value levy', () => {
