@@ -1,7 +1,7 @@
 {
-  "pipeline_run": "2026-12-22T22:50:03.309543+00:00",
-  "passed_count": 3,
-  "intercepted_count": 4,
+  "pipeline_run": "2026-12-23T22:40:26.964028+00:00",
+  "passed_count": 4,
+  "intercepted_count": 3,
   "intercepted": [
     {
       "kind": "risk_signal",
@@ -9,103 +9,48 @@
         "hs_code is missing or invalid"
       ],
       "raw": {
-        "hs_code": "8543.70 / 8471.50 / 8504.40 (electronics & electrical equipment; confirm per product)",
-        "direction": "export",
-        "country": "GLOBAL",
-        "risk_level": "High",
-        "source": "CCPIT / MOFCOM Fair Trade Alerts — Statement on US Section 301 'structural overcapacity' investigation findings and proposed tariff increases",
-        "content_en": "The China Council for the Promotion of International Trade (CCPIT) spokesperson commented on the US announcement of findings in the so-called 'structural overcapacity' Section 301 investigation and its plan to impose additional tariffs. For China-origin electronics and electrical equipment exporters, this signals elevated tariff exposure on US-bound shipments and possible knock-on effects on pricing, contracts, and supply-chain routing. Exporters should treat the measure as a live trade-policy risk: verify whether their HS codes fall within the proposed tariff annexes, model duty-inclusive landed costs, review force majeure and tariff-adjustment clauses in US sales contracts, and avoid any tariff-avoidance structuring (e.g., false origin or transshipment) that could trigger anti-circumvention or customs penalties. Where US-origin technology, software, or components are embedded, re-check BIS export control and Entity List exposure. Maintain documentation of Chinese origin and value-added to support any future exclusion or origin-based claims, and monitor MOFCOM/CCPIT updates for consultation, exclusion, or retaliation developments.",
-        "content_zh": "中国贸促会新闻发言人就美方公布所谓“结构性产能过剩”301调查结果并拟加征关税发表谈话。对中国原产电子及电气设备出口企业而言，这意味着对美出口的关税风险上升，并可能传导至定价、合同履行和供应链路径安排。企业应将此视为实时贸易政策风险：核查自身HS编码是否落入拟加征关税清单，测算含税到岸成本，审阅对美销售合同中的不可抗力与关税调整条款，并杜绝虚假原产地、转运等规避关税安排，以免触发反规避调查或海关处罚。如产品含有美国原产技术、软件或零部件，应重新核查BIS出口管制及实体清单风险。应完整保存中国原产地及增值证明材料，以备未来申请排除或原产地主张之用，并持续关注贸促会、商务部关于磋商、排除或反制措施的更新。",
-        "checklist": [
-          {
-            "phase": "技术核查",
-            "task": "HS code & tariff annex screening",
-            "desc": "Confirm the product HS code and check whether it appears in the proposed US Section 301 'structural overcapacity' tariff annexes; calculate duty-inclusive landed cost scenarios."
-          },
-          {
-            "phase": "技术核查",
-            "task": "US-origin content & BIS review",
-            "desc": "Identify US-origin technology, software, or components in the product and re-screen against BIS export controls and the Entity List before US-bound shipment."
-          },
-          {
-            "phase": "单证准备",
-            "task": "Origin & value-added documentation",
-            "desc": "Assemble certificates of Chinese origin, bills of materials, and value-added records to support origin claims and any future tariff exclusion applications."
-          },
-          {
-            "phase": "单证准备",
-            "task": "Contract tariff-adjustment clauses",
-            "desc": "Review US sales contracts for tariff pass-through, price adjustment, force majeure, and termination clauses; align Incoterms and duty responsibility with buyers."
-          },
-          {
-            "phase": "单证准备",
-            "task": "Anti-circumvention compliance",
-            "desc": "Prohibit false origin declarations or third-country transshipment to avoid the new tariffs; ensure routing and documentation reflect genuine Chinese origin."
-          },
-          {
-            "phase": "环保注册",
-            "task": "Certification & market access check",
-            "desc": "Verify destination-market certifications (e.g., FCC for US, CE/RED for EU) remain valid and that product labeling and conformity documents match current requirements."
-          },
-          {
-            "phase": "单证准备",
-            "task": "Policy monitoring & escalation",
-            "desc": "Track MOFCOM/CCPIT notices on consultations, exclusions, or countermeasures and set an internal alert for tariff effective dates and scope changes."
-          }
-        ],
-        "source_url": "http://www.ccpit.org/a/20261127/202611277mrx.html",
-        "pipeline_source": "ccpit",
-        "fetched_at": "2026-12-22T22:49:41.748280+00:00"
-      }
-    },
-    {
-      "kind": "risk_signal",
-      "reasons": [
-        "hs_code is missing or invalid"
-      ],
-      "raw": {
-        "hs_code": "9305.91 / 9305.99",
+        "hs_code": "8543.70 / 8471.50 / 8517.62 (representative electronics lines; confirm 10-digit HTS per item)",
         "direction": "export",
         "country": "US",
         "risk_level": "Medium",
-        "source": "US BIS - Department of Commerce Streamlines Export Controls for Sound Suppressors",
-        "content_en": "The US Department of Commerce (BIS) has streamlined export controls for sound suppressors (silencers) and related parts/accessories, easing licensing burdens for certain exports. For China-based exporters and traders, this signals a more predictable US licensing path for suppressor components classified under HTS 9305.91/9305.99, but does not remove end-use, end-user, and destination screening obligations. Verify the exact ECCN/Commerce Control List classification, confirm whether the streamlined treatment applies to your item and destination, and screen all parties against the BIS Entity List, SDN List, and denied party lists. Align the 10-digit HTS line with Section 301 tariff exposure and retain full origin and value documentation. Note that firearms/suppressor items may also fall under State Department ITAR jurisdiction; confirm jurisdiction before export.",
-        "content_zh": "美国商务部（BIS）已简化消音器（sound suppressors）及相关零部件的出口管制，降低了部分出口的许可负担。对于中国出口商和贸易商而言，这意味着归入HTS 9305.91/9305.99的消音器部件对美出口许可路径更具可预期性，但并未免除最终用途、最终用户和目的地筛查义务。需核实准确的ECCN/商业管制清单分类，确认简化待遇是否适用于您的物项和目的地，并对所有交易方进行BIS实体清单、SDN清单和被拒绝人员清单筛查。将10位HTS税号与301条款关税风险对齐，并保留完整的原产地和价值证明文件。注意枪支/消音器物项也可能受国务院ITAR管辖，出口前须确认管辖权。",
+        "source": "US BIS - Department of Commerce Eases Export Controls for UAE",
+        "content_en": "The US Department of Commerce (BIS) has eased export controls for the United Arab Emirates, relaxing licensing requirements for certain controlled items destined for UAE end users. For China-origin exporters shipping to or through the US market, this signals a shifting BIS posture that must be tracked against the EAR: verify whether your item's ECCN and destination now qualify for License Exception or reduced licensing, but do not assume blanket relief. US-origin content and re-export rules still apply, and Section 301 tariffs plus FCC Part 15/18 conformity remain independent obligations. Screen all parties against the Entity List, SDN, and Unverified List before shipment, and retain end-use/end-user documentation. Confirm 10-digit HTS classification and country-of-origin build-up to quantify Section 301 exposure.",
+        "content_zh": "美国商务部（BIS）已放宽对阿联酋的出口管制，对运往阿联酋最终用户的特定受控物项放松许可要求。对于对美出口或经美转运的中国出口商而言，这表明BIS政策姿态正在变化，须对照EAR持续跟踪：核实物项的ECCN及目的地是否已适用许可例外或降低许可要求，但不可假定全面豁免。美国原产成分与再出口规则仍然适用，Section 301关税及FCC Part 15/18合规仍是独立义务。发运前须对交易各方进行实体清单、SDN及未经核实清单筛查，并留存最终用途/最终用户文件。确认10位HTS归类与原产国价值构成，以量化Section 301风险敞口。",
         "checklist": [
           {
             "phase": "技术核查",
-            "task": "Confirm ECCN / CCL classification",
-            "desc": "Determine the exact ECCN and Commerce Control List entry for the suppressor or part; verify whether the streamlined BIS treatment applies to your item, destination, and end use."
+            "task": "ECCN与许可例外复核",
+            "desc": "对照EAR确认物项ECCN、目的地阿联酋及最终用户是否适用许可例外或放宽后的许可政策，形成书面归类结论。"
           },
           {
             "phase": "技术核查",
-            "task": "Check ITAR vs. EAR jurisdiction",
-            "desc": "Confirm whether the item falls under State Department ITAR (USML) rather than EAR; obtain a jurisdiction determination before any export filing."
+            "task": "FCC Part 15/18 射频合规",
+            "desc": "确认有意辐射体、模块化认证及供应商FCC ID，确保无线电子产品进入美国市场前满足FCC Part 15/18要求。"
+          },
+          {
+            "phase": "技术核查",
+            "task": "Section 301 与HTS关税测算",
+            "desc": "将10位HTS税号映射至Section 301清单及附加关税，记录原产国与价值构成，量化关税敞口。"
           },
           {
             "phase": "单证准备",
-            "task": "HTS alignment and Section 301 exposure",
-            "desc": "Map the 10-digit HTS line (9305.91/9305.99) against Section 301 lists and additional duties; document country of origin and value build-up."
+            "task": "BIS/实体清单筛查包",
+            "desc": "对交易各方开展受限方与出口管制筛查，保留受控半导体及电子物项的最终用户与最终用途声明。"
           },
           {
             "phase": "单证准备",
-            "task": "Entity List and restricted party screening",
-            "desc": "Screen all parties against the BIS Entity List, SDN List, and denied party lists; retain end-user and end-use statements for the shipment."
+            "task": "美国原产成分与再出口审查",
+            "desc": "核查物项中的美国原产技术/成分比例及再出口条件，确认是否触发EAR再出口许可要求。"
           },
           {
             "phase": "单证准备",
-            "task": "Export license application pack",
-            "desc": "Prepare the BIS license application or license exception documentation, including item description, destination, end user, and end use."
-          },
-          {
-            "phase": "环保注册",
-            "task": "FCC / product conformity check where applicable",
-            "desc": "If the shipment includes electronic or RF components, confirm FCC Part 15/18 conformity and supplier FCC IDs before US entry."
+            "task": "阿联酋目的地合规文件",
+            "desc": "针对阿联酋放宽政策，准备目的地证明、最终用户声明及许可例外适用依据，随附商业发票与装箱单归档。"
           }
         ],
-        "source_url": "https://www.bis.gov/press-release/department-commerce-streamlines-export-controls-sound-suppressors",
+        "source_url": "https://www.bis.gov/press-release/department-commerce-eases-export-controls-uae",
         "pipeline_source": "bis",
-        "fetched_at": "2026-12-22T22:49:45.327005+00:00"
+        "fetched_at": "2026-12-23T22:40:13.020311+00:00"
       }
     },
     {
@@ -114,48 +59,48 @@
         "hs_code is missing or invalid"
       ],
       "raw": {
-        "hs_code": "9302-9304 / 9305-9306 (civilian firearms, parts, and accessories)",
+        "hs_code": "9302-9304 / 9305-9306 (civilian firearms, parts and accessories)",
         "direction": "export",
         "country": "US",
         "risk_level": "Medium",
-        "source": "US BIS — Department of Commerce Rescinds Biden-Era Firearms Rule, Restoring Common Sense to Export Controls on Civilian Firearms",
-        "content_en": "The US Department of Commerce (BIS) has rescinded the Biden-era firearms export rule, easing licensing and registration burdens for civilian firearms, parts, and accessories under the EAR. Exporters should re-baseline their classification and licensing posture: confirm whether items previously treated as controlled under the rescinded rule now fall under less restrictive ECCN/AT controls or move to EAR99, and update internal compliance procedures accordingly. Because the change affects only US export controls, it does not remove other obligations: align the 10-digit HTS line with Section 301 tariff lists, screen all parties against the BIS Entity List and restricted party lists, and retain end-user/end-use documentation. Firearms remain subject to ATF, State Department (ITAR), and destination-country import licensing, and shipments to embargoed or sanctioned destinations (e.g., Russia) remain prohibited. Re-verify classification, license exceptions, and recordkeeping before any shipment relying on the rescinded rule.",
-        "content_zh": "美国商务部（BIS）已撤销拜登时期的枪支出口规则，放宽了《出口管理条例》（EAR）下民用枪支、零部件及配件的许可与登记负担。出口商应重新评估归类与许可策略：确认此前依据被撤销规则受管制的物项，现是否适用限制更少的 ECCN/AT 管制或归入 EAR99，并相应更新内部合规程序。该变化仅涉及美国出口管制，并不免除其他义务：需将 10 位 HTS 税号与 301 条款加征清单对齐，对所有交易方进行 BIS 实体清单及受限方名单筛查，并留存最终用户/最终用途证明。枪支仍受 ATF、国务院（ITAR）及目的国进口许可约束，对禁运或受制裁目的地（如俄罗斯）的出口仍被禁止。在依赖被撤销规则发运前，应重新核实归类、许可例外及记录保存要求。",
+        "source": "US BIS - Department of Commerce Rescinds Biden-Era Firearms Rule, Restoring Common Sense to Export Controls on Civilian Firearms",
+        "content_en": "The US Department of Commerce (BIS) has rescinded the Biden-era firearms export rule, easing licensing and registration burdens for civilian firearms, parts, and accessories under the EAR. Exporters should re-verify the current ECCN/Commerce Control List classification for firearms and related items, confirm whether the rescinded rule's prior license requirements and reporting obligations no longer apply, and update internal compliance procedures accordingly. Despite the relaxation, Section 301 tariff exposure, HTS classification accuracy, restricted party/Entity List screening, and end-user/end-use due diligence remain mandatory. Firearms exports still require compliance with ITAR where applicable (State Department jurisdiction) and with destination-country import controls.",
+        "content_zh": "美国商务部（BIS）已撤销拜登时期的枪支出口规则，放宽了《出口管理条例》（EAR）下民用枪支、零部件及配件的许可与登记负担。出口商应重新核实枪支及相关物项当前的ECCN/商业管制清单分类，确认被撤销规则下的原有许可要求和报告义务是否不再适用，并相应更新内部合规程序。尽管管制有所放松，但301条款关税风险、HTS归类准确性、受限方/实体清单筛查以及最终用户/最终用途尽职调查仍为强制要求。枪支出口仍需遵守适用的《国际武器贸易条例》（ITAR，国务院管辖）及目的国进口管制。",
         "checklist": [
           {
             "phase": "技术核查",
-            "task": "Re-classify firearms and parts under the post-rescission EAR",
-            "desc": "Confirm whether each firearm, part, or accessory previously controlled under the rescinded Biden-era rule now falls under a less restrictive ECCN/AT entry or EAR99; document the classification basis and update the internal control matrix."
+            "task": "Re-classify firearms under EAR/CCL",
+            "desc": "Re-verify ECCN and CCL classification for civilian firearms, parts, and accessories following rescission of the Biden-era rule; confirm whether prior license exceptions or reporting requirements have changed."
           },
           {
             "phase": "技术核查",
-            "task": "Verify ITAR/ATF and destination import licensing",
-            "desc": "Confirm State Department (ITAR) and ATF requirements still apply where relevant, and obtain destination-country import permits before shipment; the BIS rescission does not waive these regimes."
+            "task": "Confirm ITAR vs. EAR jurisdiction",
+            "desc": "Determine whether items fall under State Department ITAR jurisdiction or Commerce EAR; document jurisdiction determination and any required DDTC registration."
           },
           {
             "phase": "单证准备",
-            "task": "Align 10-digit HTS with Section 301 tariff lists",
-            "desc": "Map the HTS line for firearms, parts, and accessories against Section 301 lists and additional duties; document country of origin and value build-up to quantify tariff exposure."
+            "task": "HTS and Section 301 tariff mapping",
+            "desc": "Map the 10-digit HTS line for firearms and parts against Section 301 lists and additional duties; document country of origin and value build-up."
           },
           {
             "phase": "单证准备",
-            "task": "BIS Entity List and restricted party screening",
-            "desc": "Screen the buyer, consignee, end user, and freight forwarder against the BIS Entity List, SDN list, and other restricted party lists; retain screening records and end-user/end-use statements."
+            "task": "Restricted party and Entity List screening",
+            "desc": "Run BIS Entity List, SDN, and restricted party screening on all consignees, end users, and intermediaries; retain screening records and end-user/end-use statements."
           },
           {
             "phase": "单证准备",
-            "task": "Sanctions and embargo destination check",
-            "desc": "Confirm the destination is not subject to US embargo or sanctions (e.g., Russia, Iran, North Korea); block any Russia-bound firearms shipments and document the denial."
+            "task": "Update export license and recordkeeping procedures",
+            "desc": "Revise internal compliance manuals, license application workflows, and recordkeeping to reflect the rescinded rule; train export staff on the new requirements."
           },
           {
-            "phase": "单证准备",
-            "task": "Update EAR recordkeeping and license exception files",
-            "desc": "Revise internal compliance procedures to reflect the rescission, retain classification, licensing, and screening records for the EAR five-year retention period, and train export staff on the new baseline."
+            "phase": "环保注册",
+            "task": "Destination-country import and safety compliance",
+            "desc": "Confirm destination market import permits, firearms safety markings, and any FCC/radio requirements for electronic accessories before shipment."
           }
         ],
         "source_url": "https://www.bis.gov/press-release/department-commerce-rescinds-biden-era-firearms-rule-restoring-common-sense-export-controls-civilian",
         "pipeline_source": "bis",
-        "fetched_at": "2026-12-22T22:49:59.075696+00:00"
+        "fetched_at": "2026-12-23T22:40:22.780396+00:00"
       }
     },
     {
@@ -164,48 +109,53 @@
         "hs_code is missing or invalid"
       ],
       "raw": {
-        "hs_code": "8542.31 / 8542.39 / 8471.50 (semiconductor devices, ICs, and related electronic assemblies)",
+        "hs_code": "8542.31 / 8542.39 / 8471.50 (semiconductor devices, integrated circuits, and related electronic assemblies)",
         "direction": "export",
         "country": "US",
         "risk_level": "High",
         "source": "US BIS - Department of Commerce Entity List Expansion (Affiliates of Listed Entities)",
-        "content_en": "The U.S. Department of Commerce (BIS) has expanded the Entity List to cover affiliates of listed entities, extending export licensing requirements to related companies that were not previously named. For China-origin exports of semiconductors, integrated circuits, and electronic assemblies destined for the United States or routed through U.S.-linked supply chains, this means enhanced due diligence is required: screen all counterparties, parents, subsidiaries, and affiliates against the Entity List and the Affiliates Rule; verify that no listed entity holds a controlling or significant ownership interest in the buyer; and confirm that items classified under ECCN 3A001, 3A090, 4A090, or EAR99 are not destined for restricted end uses. Exporters must also align 10-digit HTS codes with Section 301 tariff lists, maintain FCC Part 15/18 conformity documentation for RF devices, and retain end-user/end-use statements. License applications (BIS-748P) may be required for items subject to the EAR destined for listed affiliates, with a presumption of denial for advanced computing and semiconductor manufacturing items.",
-        "content_zh": "美国商务部（BIS）已将实体清单扩展至所列实体的关联公司，将出口许可要求延伸至此前未被点名的关联企业。对于中国原产的半导体、集成电路及电子组件出口至美国或经由美国关联供应链转运的情形，需加强尽职调查：对所有交易对手、母公司、子公司及关联方进行实体清单及关联规则筛查；核实买方是否由所列实体控制或持有重大股权；确认归类于ECCN 3A001、3A090、4A090或EAR99的物项不用于受限最终用途。出口商还须将10位HS编码与301条款关税清单对齐，为射频设备保留FCC Part 15/18合规文件，并留存最终用户/最终用途声明。运往所列实体关联方的受EAR管辖物项可能需要提交BIS-748P许可申请，先进计算及半导体制造物项适用推定拒绝政策。",
+        "content_en": "The US Department of Commerce (BIS) has expanded the Entity List to cover affiliates of listed entities, extending export control restrictions to related companies, subsidiaries, and joint ventures connected to listed parties. For China-origin exports of semiconductors, integrated circuits, and electronic assemblies to the United States or involving US-origin technology, this means enhanced due diligence is required: screen all counterparties, affiliates, and beneficial owners against the Entity List and the Affiliates Rule; verify that no listed entity holds a controlling or significant ownership interest in the buyer; confirm US HTS 10-digit classification and Section 301 tariff exposure; and ensure FCC Part 15/18 conformity for wireless or RF devices. Exporters must obtain BIS licenses where required and retain end-user/end-use documentation. Transactions involving affiliates of listed entities may be subject to the same license requirements as the listed entity itself, and deemed exports/re-exports of US-origin technology must be assessed.",
+        "content_zh": "美国商务部（BIS）已将实体清单扩展至所列实体的关联公司，将出口管制限制延伸至与所列方有关联的公司、子公司和合资企业。对于中国向美国出口半导体、集成电路及电子组件，或涉及美国原产技术的交易，这意味着需要加强尽职调查：对所有交易对手、关联方及受益所有人进行实体清单及关联方规则筛查；核实买方是否由所列实体控制或持有重大权益；确认美国HTS 10位编码及301条款关税风险；并确保无线或射频设备符合FCC Part 15/18要求。出口商须在需要时取得BIS许可证，并保留最终用户/最终用途文件。涉及所列实体关联方的交易可能适用与所列实体本身相同的许可要求，且须评估美国原产技术的视同出口/再出口。",
         "checklist": [
           {
             "phase": "技术核查",
             "task": "Entity List & Affiliates Rule screening",
-            "desc": "Screen the buyer, its parent, subsidiaries, and affiliates against the BIS Entity List and the Affiliates Rule; document ownership percentages and confirm no listed entity exercises control over the counterparty."
+            "desc": "Screen the buyer, all affiliates, subsidiaries, joint ventures, and beneficial owners against the BIS Entity List and the Affiliates Rule; document ownership chains and confirm no listed entity holds a controlling or significant interest."
           },
           {
             "phase": "技术核查",
-            "task": "ECCN classification & license determination",
-            "desc": "Classify items under the EAR (e.g., 3A001, 3A090, 4A090, EAR99) and determine whether a BIS-748P license is required for the destination and end user; note presumption of denial for advanced computing and semiconductor manufacturing equipment."
+            "task": "US HTS & Section 301 tariff mapping",
+            "desc": "Classify the product under the correct 10-digit US HTS line, check Section 301 List coverage and additional duty rates, and document country of origin and value build-up."
           },
           {
-            "phase": "单证准备",
-            "task": "HTS & Section 301 tariff alignment",
-            "desc": "Map the 10-digit HTS line against Section 301 lists and additional duties; document country of origin, value build-up, and any exclusion requests."
-          },
-          {
-            "phase": "单证准备",
+            "phase": "技术核查",
             "task": "FCC Part 15 / Part 18 conformity",
-            "desc": "Confirm intentional radiators, modular approvals, and supplier FCC IDs for wireless electronics before U.S. entry; retain test reports and DoC/ID documentation."
+            "desc": "Confirm intentional radiators, modular approvals, and supplier FCC IDs for wireless or RF electronics before US entry; verify test reports and labeling."
           },
           {
             "phase": "单证准备",
-            "task": "End-user / end-use statement pack",
-            "desc": "Obtain and retain signed end-user and end-use statements, plus a non-re-export commitment, for controlled semiconductors and electronic assemblies."
+            "task": "BIS license determination & end-use statements",
+            "desc": "Determine whether a BIS export license is required for the transaction, including deemed export/re-export of US-origin technology; obtain and retain end-user and end-use statements."
+          },
+          {
+            "phase": "单证准备",
+            "task": "Restricted party & red-flag review",
+            "desc": "Run consolidated restricted party screening (Entity List, SDN, Unverified List, MEU List) and review for red flags such as unusual routing, affiliate intermediaries, or end-use ambiguity."
+          },
+          {
+            "phase": "单证准备",
+            "task": "Commercial invoice & origin documentation",
+            "desc": "Prepare commercial invoice, packing list, certificate of origin, and technical specifications consistent with HTS classification and license conditions; retain records for BIS audit."
           },
           {
             "phase": "环保注册",
-            "task": "Restricted substance & WEEE/RoHS check",
-            "desc": "Verify RoHS/REACH-equivalent substance compliance and producer responsibility registration where applicable for electronic assemblies entering U.S. channels."
+            "task": "Product compliance documentation",
+            "desc": "Confirm RoHS/REACH-type substance declarations and safety documentation where applicable to electronic assemblies; align labeling with US import requirements."
           }
         ],
         "source_url": "https://www.bis.gov/press-release/department-commerce-expands-entity-list-cover-affiliates-listed-entities",
         "pipeline_source": "bis",
-        "fetched_at": "2026-12-22T22:50:03.308855+00:00"
+        "fetched_at": "2026-12-23T22:40:26.963099+00:00"
       }
     }
   ]
