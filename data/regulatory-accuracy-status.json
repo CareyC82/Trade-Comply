@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T22:30:38.874Z",
+  "generated_at": "2026-12-29T01:36:50.310Z",
   "ok": true,
   "source_control": {
     "source_count": 60,
@@ -14,7 +14,7 @@
         "country": "US",
         "optional": true,
         "error": "HTTP 403 (site WAF may block bots; tried https://apps.fcc.gov/oetcf/kdb/index.cfm)",
-        "last_checked_at": "2026-12-27T21:58:23.909Z",
+        "last_checked_at": "2026-12-29T01:36:50.058Z",
         "official_url": "https://apps.fcc.gov/oetcf/kdb/index.cfm",
         "manual_reviewed_at": "2026-09-07",
         "manual_review_due_at": "2026-10-07",
@@ -23,17 +23,17 @@
         "next_action": "Retry FCC headlines and the official OET KDB fallback; keep the source optional when FCC blocks automated access."
       },
       {
-        "id": "in-dgft",
-        "country": "IN",
+        "id": "kr-kcs",
+        "country": "KR",
         "optional": false,
-        "error": "HTTP 403 (site WAF may block bots; tried https://www.dgft.gov.in/CP/?opt=notification)",
-        "last_checked_at": "2026-12-27T21:58:23.909Z",
-        "official_url": "https://www.dgft.gov.in/CP/?opt=notification",
+        "error": "fetch failed",
+        "last_checked_at": "2026-12-29T01:36:50.058Z",
+        "official_url": "https://www.customs.go.kr/english/main.do",
         "manual_reviewed_at": null,
         "manual_review_due_at": null,
         "manual_review_current": false,
         "evidence_boundary": "",
-        "next_action": "Open the official DGFT notification list and record a dated manual source review; repeat every 7 days while automated access remains blocked."
+        "next_action": "Retry the official source and inspect its identity fingerprint before changing any rule."
       }
     ],
     "pending_effective_date_sources": [
@@ -41,8 +41,8 @@
     ],
     "global_transport_health": {
       "freshness": {
-        "timestamp": "2026-12-27T21:58:23.909Z",
-        "age_days": 0.02,
+        "timestamp": "2026-12-29T01:36:50.058Z",
+        "age_days": 0,
         "current": true,
         "max_age_days": 2
       },
@@ -56,7 +56,7 @@
       }
     },
     "automation_launch_freshness": {
-      "timestamp": "2026-12-27T22:30:38.734Z",
+      "timestamp": "2026-12-29T01:36:50.202Z",
       "age_days": 0,
       "current": true,
       "max_age_days": 2
