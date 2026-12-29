@@ -1,7 +1,7 @@
 {
-  "pipeline_run": "2026-12-29T01:36:05.996811+00:00",
-  "passed_count": 1,
-  "intercepted_count": 3,
+  "pipeline_run": "2026-12-29T23:14:03.655646+00:00",
+  "passed_count": 2,
+  "intercepted_count": 2,
   "intercepted": [
     {
       "kind": "risk_signal",
@@ -9,103 +9,53 @@
         "hs_code is missing or invalid"
       ],
       "raw": {
-        "hs_code": "8543.70 / 8471.50 / 8517.62",
-        "direction": "export",
-        "country": "GLOBAL",
-        "risk_level": "High",
-        "source": "CCPIT / MOFCOM Fair Trade Alerts",
-        "content_en": "The China Council for the Promotion of International Trade (CCPIT) spokesperson commented on the U.S. Congress passing the Export Control Modernization Act of 2026. The Act is expected to broaden U.S. extraterritorial export control reach, tighten controls on advanced computing, semiconductor manufacturing equipment, and related technology, and increase scrutiny of third-country re-exports. Chinese exporters of high-tech electronics, computing hardware, and dual-use items should treat this as a high-risk compliance signal: re-screen product classifications against U.S. ECCN/HTS and China dual-use lists, review end-user and end-use declarations, and strengthen contract clauses on re-export restrictions and compliance warranties. Where U.S.-origin technology, software, or components are embedded, assess de minimis and foreign direct product rule exposure before shipment.",
-        "content_zh": "中国贸促会新闻发言人就美国国会审议通过《2026年出口管制现代化法案》发表谈话。该法案预计将扩大美国出口管制的域外适用范围，收紧对先进计算、半导体制造设备及相关技术的管控，并加强对第三国转口的审查。中国高科技电子产品、计算硬件及两用物项出口企业应将其视为高风险合规信号：重新对照美国ECCN/HTS及中国两用物项清单核查产品分类，审查最终用户与最终用途声明，并在合同中强化转口限制与合规保证条款。如产品含有美国原产技术、软件或零部件，出货前应评估最低比例规则及外国直接产品规则的适用风险。",
-        "checklist": [
-          {
-            "phase": "技术核查",
-            "task": "Re-classify products against U.S. ECCN/HTS and China dual-use lists",
-            "desc": "Map each exported item to its U.S. ECCN and HTS code and to the China dual-use export control list; flag advanced computing, semiconductor equipment, and encryption items for enhanced review under the 2026 Act."
-          },
-          {
-            "phase": "技术核查",
-            "task": "Assess U.S.-origin content and FDP rule exposure",
-            "desc": "Calculate de minimis U.S.-origin content and determine whether the foreign direct product rule may apply to items produced using U.S. technology or software; document the conclusion in the export file."
-          },
-          {
-            "phase": "单证准备",
-            "task": "Prepare China export declaration baseline",
-            "desc": "Prepare commercial invoice, packing list, contract, and export license slots for general electronics, ensuring HS codes and item descriptions match the actual goods."
-          },
-          {
-            "phase": "单证准备",
-            "task": "Dual-use & encryption screening",
-            "desc": "Run China export control and cryptography reviews for wireless/secure computing features and retain screening records for audit."
-          },
-          {
-            "phase": "单证准备",
-            "task": "End-user and end-use documentation",
-            "desc": "Obtain end-user certificates and end-use statements; screen all parties against restricted party lists and add re-export restriction and compliance warranty clauses to contracts."
-          },
-          {
-            "phase": "环保注册",
-            "task": "Destination-market certification and environmental check",
-            "desc": "Confirm destination-market certification (e.g., FCC, CE/RED, PSE, KC) and RoHS/REACH/WEEE obligations where applicable before shipment."
-          }
-        ],
-        "source_url": "http://www.ccpit.org/a/20261224/202612248b9g.html",
-        "pipeline_source": "ccpit",
-        "fetched_at": "2026-12-29T01:35:54.110551+00:00"
-      }
-    },
-    {
-      "kind": "risk_signal",
-      "reasons": [
-        "hs_code is missing or invalid"
-      ],
-      "raw": {
-        "hs_code": "8543.70 / 8471.30 / 8504.40 (electronics & electrical equipment subject to Section 301 review)",
+        "hs_code": "8543.70 / 8471.30 / 8507.60 (electronics & electrical goods subject to Section 301 review)",
         "direction": "export",
         "country": "GLOBAL",
         "risk_level": "High",
         "source": "CCPIT / MOFCOM Fair Trade Alerts — Statement on US Section 301 'structural overcapacity' investigation findings and proposed tariff increases",
-        "content_en": "The China Council for the Promotion of International Trade (CCPIT) spokesperson commented on the US announcement of findings in the so-called 'structural overcapacity' Section 301 investigation and its plan to impose additional tariffs. For Chinese exporters of electronics, electrical equipment, and related high-tech goods, this signals elevated tariff exposure on US-bound shipments and possible scope expansion to downstream products. Exporters should treat the proposed measures as a live trade-policy risk: confirm whether their HS codes fall within the announced or proposed product lists, model landed-cost impact of additional Section 301 duties stacked on existing MFN and prior Section 301 rates, and review contract clauses on tariff allocation, price adjustment, and force majeure. Because the measures are policy-driven and may change through public comment and consultation, monitor MOFCOM/CCPIT and USTR updates, preserve origin and valuation documentation, and avoid transshipment or origin misdeclaration that could trigger anti-circumvention penalties. Where US-origin technology, software, or components are embedded, screen BIS export control and Entity List exposure before shipment.",
-        "content_zh": "中国贸促会新闻发言人就美方公布所谓“结构性产能过剩”301调查结果并拟加征关税发表谈话。对出口电子、电气设备及相关高技术产品的中国企业而言，这意味着输美货物面临更高的关税风险，且措施范围可能向下游产品延伸。出口企业应将拟议措施视为现实的贸易政策风险：核实自身HS编码是否落入已公布或拟议的产品清单，测算在现有最惠国税率及此前301关税基础上叠加新增关税后的到岸成本影响，并审查合同中关于关税分担、价格调整和不可抗力的条款。鉴于相关措施属政策驱动，可能经公众评论和磋商发生变化，应持续跟踪商务部、贸促会及美国贸易代表办公室的动态，完整保存原产地和估价单证，避免转运或原产地申报不实引发反规避处罚。如产品含有美国原产技术、软件或零部件，出货前应进行BIS出口管制和实体清单筛查。",
+        "content_en": "The China Council for the Promotion of International Trade (CCPIT) spokesperson commented on the US announcement of findings in the so-called 'structural overcapacity' Section 301 investigation and its plan to impose additional tariffs. For Chinese exporters of electronics, electrical equipment, batteries, and related high-tech goods, this signals elevated tariff exposure and possible new Section 301 duty lines on top of existing measures. Exporters should treat the announcement as a tariff and trade-policy risk signal: monitor the USTR Federal Register notice for the final product list, effective dates, and exclusion processes; re-check HS classification against US HTS and Section 301 subheadings; model landed-cost impact for US-bound shipments; and review contract terms (price adjustment, Incoterms, duty allocation) with US buyers. Where goods contain US-origin technology or are subject to BIS export controls, confirm license and Entity List exposure before shipment. Maintain documentation supporting product origin and value to respond to customs inquiries and potential anti-circumvention scrutiny.",
+        "content_zh": "中国贸促会新闻发言人就美方公布所谓“结构性产能过剩”301调查结果并拟加征关税发表谈话。对出口电子、电气设备、电池及相关高科技产品的中国企业而言，此举意味着关税风险上升，可能在现有措施之上新增301关税税目。出口企业应将此公告视为关税与贸易政策风险信号：密切关注美国贸易代表办公室（USTR）联邦公报关于最终产品清单、生效日期及排除程序的公告；对照美国HTS及301子目复核HS归类；测算对美货物的到岸成本影响；并与美国买方审查合同条款（价格调整、贸易术语、关税分担）。如货物含美国原产技术或受BIS出口管制约束，出货前须确认许可及实体清单风险。保留原产地与价值证明文件，以应对海关问询及潜在的反规避审查。",
         "checklist": [
           {
             "phase": "技术核查",
-            "task": "HS编码与301清单比对",
-            "desc": "逐一核对出口产品的中国HS编码与美国HTS编码，确认是否落入本次“结构性产能过剩”301调查已公布或拟议加征关税的产品清单，并评估叠加税率后的到岸成本。"
+            "task": "HS归类与301税目复核",
+            "desc": "对照美国HTS及USTR公布的301调查产品清单，逐项复核出口电子/电气产品的HS编码与301子目，确认是否落入拟加征关税范围。"
           },
           {
             "phase": "技术核查",
-            "task": "美国原产技术/零部件筛查",
-            "desc": "识别产品中嵌入的美国原产技术、软件、芯片或设备，开展BIS出口管制分类（ECCN）与实体清单筛查，评估再出口许可风险。"
+            "task": "美国原产技术与BIS管制筛查",
+            "desc": "核查产品是否含美国原产技术、软件或受控部件，评估BIS出口管制、实体清单及再出口条件，必要时申请许可或调整供应链。"
           },
           {
             "phase": "单证准备",
-            "task": "原产地与估价单证留存",
-            "desc": "完整保存原产地证明、生产记录、发票与估价资料，确保申报真实一致，防范反规避调查及转运认定风险。"
+            "task": "原产地与价值证明文件",
+            "desc": "准备原产地证、成本构成与价值说明、生产流程记录，以应对美国海关原产地核查及反规避调查。"
           },
           {
             "phase": "单证准备",
-            "task": "合同关税条款审查",
-            "desc": "审查对美销售合同中的关税分担、价格调整、交货条件（Incoterms）及不可抗力条款，明确新增关税的承担方与调价机制。"
+            "task": "合同关税条款重谈",
+            "desc": "与美方买方审查价格调整机制、Incoterms、关税分担与不可抗力条款，明确新增301关税的承担方式。"
           },
           {
             "phase": "单证准备",
-            "task": "出口申报基础单证准备",
-            "desc": "准备商业发票、装箱单、合同及出口许可证件槽位，确保一般电子产品出口申报要素齐全。"
+            "task": "出口申报基础单证",
+            "desc": "备齐商业发票、装箱单、合同及出口许可栏位，确保申报信息与301税目复核结果一致。"
           },
           {
             "phase": "环保注册",
             "task": "目标市场合规与认证核查",
-            "desc": "结合最终目的国核查CE/RED、FCC、PSE、KC等认证及RoHS/REACH、WEEE等环保义务，避免因认证缺失导致清关受阻。"
+            "desc": "确认产品在目标市场的强制性认证（如FCC、CE、KC、PSE等）及环保注册要求，避免因认证缺失叠加关税风险。"
           },
           {
             "phase": "技术核查",
-            "task": "政策动态跟踪与应对",
-            "desc": "持续跟踪商务部、贸促会及USTR关于301调查结果、公众评论期和最终措施的公告，建立关税情景测算与客户沟通预案。"
+            "task": "关税成本与排除程序跟踪",
+            "desc": "建立USTR联邦公报跟踪机制，评估申请301排除的可能性，并测算加征关税后的到岸成本与报价调整方案。"
           }
         ],
         "source_url": "http://www.ccpit.org/a/20261127/202611277mrx.html",
         "pipeline_source": "ccpit",
-        "fetched_at": "2026-12-29T01:35:59.172890+00:00"
+        "fetched_at": "2026-12-29T23:13:58.763273+00:00"
       }
     },
     {
@@ -118,44 +68,44 @@
         "direction": "export",
         "country": "US",
         "risk_level": "High",
-        "source": "US BIS Entity List rule (advanced computing, semiconductor manufacturing equipment, and associated technology transfers)",
-        "content_en": "BIS has added entities to the Entity List tied to advanced computing items, semiconductor manufacturing equipment, and related technology transfers. China-origin exporters shipping to or through the United States must treat this as a high-risk control signal: screen all counterparties (including distributors, consignees, and end users) against the Entity List and the consolidated screening list, confirm whether items fall under the EAR (ECCN classification, license requirements, license exceptions), and verify that no advanced computing ICs, SME, or associated technology are routed to listed parties. Align the 10-digit HTS line with Section 301 lists and additional duties, and retain end-use/end-user statements. FCC Part 15/18 conformity remains required for wireless electronics entering the US market.",
-        "content_zh": "美国商务部BIS已将涉及先进计算物项、半导体制造设备及相关技术转让的实体列入实体清单。中国出口商向美国出口或经美国转运时，应将其视为高风险管制信号：对所有交易方（含分销商、收货人、最终用户）进行实体清单及综合筛查名单核查，确认物项是否受EAR管辖（ECCN归类、许可要求及许可例外），并核实先进计算芯片、半导体制造设备及相关技术未流向清单实体。同时将10位HS编码与301条款清单及附加关税对齐，留存最终用途/最终用户声明。无线电子产品进入美国市场仍需符合FCC Part 15/18要求。",
+        "source": "US BIS Entity List Rule (Advanced Computing & Semiconductor Manufacturing Support)",
+        "content_en": "BIS has added entities to the Entity List tied to advanced computing items, semiconductor manufacturing equipment, and associated technology transfers. Exporters of advanced computing ICs, wafer fab equipment, and related technology to or involving listed parties now face a presumption of denial and mandatory license requirements. Before any US-bound or US-origin shipment, screen all parties (consignee, end user, intermediate consignees, freight forwarders) against the Entity List and the EAR Commerce Control List; confirm ECCN classification, license exception eligibility, and end-use/end-user statements. Align the 10-digit HTS line with Section 301 lists and assess additional duty exposure. Retain screening records and license documentation for five years.",
+        "content_zh": "美国商务部BIS已将涉及先进计算物项、半导体制造设备及相关技术转让的实体列入实体清单。向清单实体出口或涉及清单实体的先进计算芯片、晶圆制造设备及相关技术，将适用“推定拒绝”审查并须申请许可证。对美出口或美国原产物项发运前，须对收货人、最终用户、中间收货人及货代进行实体清单与EAR商业管制清单筛查，确认ECCN归类、许可例外适用性及最终用途/最终用户声明；同时将10位HS编码与301条款清单比对，评估加征关税风险。筛查记录与许可文件须留存五年。",
         "checklist": [
           {
             "phase": "技术核查",
-            "task": "ECCN classification & EAR license review",
-            "desc": "Classify advanced computing ICs, SME, and related technology under the EAR; determine ECCN, license requirements, and available license exceptions before any US-bound shipment."
+            "task": "ECCN归类与许可判定",
+            "desc": "对先进计算芯片、半导体制造设备及配套技术逐项确认ECCN编码，判断是否落入新增实体清单管控范围及是否需申请BIS许可证。"
           },
           {
             "phase": "技术核查",
-            "task": "Entity List & restricted party screening",
-            "desc": "Screen all counterparties, distributors, consignees, and end users against the BIS Entity List and consolidated screening list; document results and escalate any match."
-          },
-          {
-            "phase": "技术核查",
-            "task": "FCC Part 15 / Part 18 RF conformity",
-            "desc": "Confirm intentional radiators, modular approvals, and supplier FCC IDs for wireless electronics before US entry."
+            "task": "实体清单与受限方筛查",
+            "desc": "对收货人、最终用户、中间收货人、货代及关联方进行Entity List、SDN及未核实清单筛查，留存筛查截图与日期记录。"
           },
           {
             "phase": "单证准备",
-            "task": "Section 301 & HTS tariff exposure",
-            "desc": "Map the 10-digit HTS line against Section 301 lists and additional duties; document country of origin and value build-up."
+            "task": "最终用途/最终用户声明",
+            "desc": "取得买方签署的End-Use/End-User Statement，明确物项用途、不转售、不用于受限半导体或先进计算项目。"
           },
           {
             "phase": "单证准备",
-            "task": "End-use / end-user statement pack",
-            "desc": "Retain signed end-use and end-user statements and a BIS screening record for controlled semiconductors and SME; keep records for the required retention period."
+            "task": "HTS与301条款关税比对",
+            "desc": "将10位HTS编码与Section 301清单及加征税率比对，核算原产地与价值构成，评估关税成本。"
           },
           {
             "phase": "单证准备",
-            "task": "Technology transfer documentation",
-            "desc": "Document any associated technology, software, or technical assistance transfers and confirm they are not destined for listed entities or prohibited end uses."
+            "task": "FCC Part 15/18射频合规",
+            "desc": "确认无线电子产品的FCC ID、模块认证及供应商符合性声明，确保对美市场准入文件齐备。"
+          },
+          {
+            "phase": "环保注册",
+            "task": "许可与记录留存",
+            "desc": "如触发许可要求，提交BIS许可申请并保存许可编号、筛查记录及交易单证至少五年备查。"
           }
         ],
         "source_url": "https://www.bis.gov/",
         "pipeline_source": "bis",
-        "fetched_at": "2026-12-29T01:36:02.737816+00:00"
+        "fetched_at": "2026-12-29T23:14:01.242093+00:00"
       }
     }
   ]

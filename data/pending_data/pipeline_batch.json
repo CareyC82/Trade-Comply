@@ -1,44 +1,93 @@
 {
-  "pipeline_run": "2026-12-29T01:36:05.996811+00:00",
+  "pipeline_run": "2026-12-29T23:14:03.655646+00:00",
   "signals": [
+    {
+      "hs_code": "8543.70",
+      "direction": "export",
+      "country": "GLOBAL",
+      "risk_level": "High",
+      "source": "CCPIT / MOFCOM Fair Trade Alerts",
+      "content_en": "The US Congress has passed the Export Control Modernization Act of 2026, which is expected to broaden US extraterritorial export control reach, tighten controls on advanced computing, semiconductor, and dual-use electronics, and increase Entity List and end-use screening obligations for third-country transactions. For China-origin electronics exports to global markets, this raises the risk of US re-export controls, de minimis US-content thresholds, and customer/supplier screening exposure. Exporters should re-map product BOMs for US-origin controlled content, refresh end-use and end-user declarations, and align China export licensing with US extraterritorial requirements before shipment.",
+      "content_zh": "美国国会审议通过《2026年出口管制现代化法案》，预计将扩大美国出口管制的域外适用范围，收紧对先进计算、半导体及两用电子产品的管控，并强化对第三国交易的实体清单和最终用途审查义务。对于面向全球市场出口的中国原产电子产品，该法案将提高美国再出口管制、美国成分最低比例门槛以及客户/供应商筛查风险。出口商应在发货前重新梳理产品BOM中的美国原产受控成分，更新最终用途和最终用户声明，并使中国出口许可与美国域外要求保持一致。",
+      "checklist": [
+        {
+          "phase": "技术核查",
+          "task": "BOM与受控成分排查",
+          "desc": "梳理产品物料清单，识别美国原产受控电子元器件、软件和技术，评估是否触发美国再出口或最低比例规则。"
+        },
+        {
+          "phase": "技术核查",
+          "task": "两用物项与加密功能筛查",
+          "desc": "对无线通信、安全计算、加密模块等功能开展中国两用物项出口管制和密码审查，确认是否需要出口许可。"
+        },
+        {
+          "phase": "单证准备",
+          "task": "最终用途与最终用户声明",
+          "desc": "取得并归档客户最终用途、最终用户声明，核查是否涉及美国实体清单、军事最终用途或受限行业。"
+        },
+        {
+          "phase": "单证准备",
+          "task": "出口报关基础单证",
+          "desc": "准备商业发票、装箱单、合同及出口许可证栏位，确保HS编码、品名、数量与许可信息一致。"
+        },
+        {
+          "phase": "单证准备",
+          "task": "客户与供应链筛查",
+          "desc": "对境外客户、代理商和物流路径开展制裁名单、实体清单及受限交易方筛查，保留筛查记录。"
+        },
+        {
+          "phase": "环保注册",
+          "task": "目标市场认证与环保合规",
+          "desc": "根据目的地核查CE/FCC/KC/PSE等认证及RoHS/REACH/WEEE等环保注册要求，避免因认证缺失导致清关受阻。"
+        }
+      ],
+      "source_url": "http://www.ccpit.org/a/20261224/202612248b9g.html",
+      "pipeline_source": "ccpit",
+      "fetched_at": "2026-12-29T23:13:55.529446+00:00"
+    },
     {
       "hs_code": "8542.31",
       "direction": "export",
       "country": "US",
       "risk_level": "High",
       "source": "US BIS Interim Final Rule — Foreign-Produced Direct Product Controls for High-Performance AI Chips",
-      "content_en": "The US Bureau of Industry and Security (BIS) has issued an interim final rule expanding licensing requirements under the Export Administration Regulations (EAR) for exports and reexports of advanced computing integrated circuits and certain foreign-produced direct products (FDP). The rule extends the scope of controls to foreign-made items produced using US-origin technology, software, or equipment, and imposes new end-use and end-user restrictions on high-performance AI chips. Exporters must align their 10-digit HTS classifications, screen all parties against the Entity List and restricted party lists, obtain BIS licenses where required, and maintain end-use/end-user statements. Section 301 tariff exposure and FCC Part 15/18 conformity obligations also apply to US-bound electronics. Non-compliance may result in civil and criminal penalties, license denials, and supply chain disruption.",
-      "content_zh": "美国商务部工业与安全局（BIS）发布临时最终规则，扩大《出口管理条例》（EAR）下对高性能人工智能芯片及特定外国直接产品（FDP）的出口和再出口许可要求。该规则将管制范围延伸至使用美国原产技术、软件或设备生产的外国制造物项，并对高性能AI芯片新增最终用途和最终用户限制。出口商须对齐10位HS编码、对所有交易方进行实体清单和受限方名单筛查、在需要时取得BIS许可，并保留最终用途/最终用户声明。输美电子产品还须关注301条款关税风险及FCC Part 15/18合规义务。违规可能导致民事和刑事处罚、许可被拒及供应链中断。",
+      "content_en": "The US Bureau of Industry and Security (BIS) has issued an interim final rule expanding licensing requirements for exports and reexports of advanced computing integrated circuits and certain foreign-produced direct products (FDP) that are produced using US-origin technology or equipment. Shipments of high-performance AI chips, and foreign-made items that are direct products of US-controlled technology, now require a BIS license unless a license exception applies. Exporters must classify items under the correct 10-digit HTS line and ECCN, screen all parties against the Entity List and other restricted party lists, and obtain end-use/end-user statements. Section 301 tariffs and FCC Part 15/18 conformity obligations also apply to US-bound electronics. Non-compliance risks license denial, seizure, and civil penalties.",
+      "content_zh": "美国工业与安全局（BIS）发布临时最终规则，扩大对先进计算集成电路及某些使用美国原产技术或设备生产的外国直接产品（FDP）的出口和再出口许可要求。高性能AI芯片及受美国管制技术直接生产的外国制造物项，除适用许可例外外，现均需取得BIS许可。出口商须按正确的10位HTS编码和ECCN进行归类，对所有相关方进行实体清单及其他受限方名单筛查，并取得最终用途/最终用户声明。输美电子产品还须遵守301条款关税及FCC Part 15/18合规要求。违规将面临许可被拒、货物扣押及民事处罚风险。",
       "checklist": [
         {
           "phase": "技术核查",
-          "task": "AI芯片FDP范围判定",
-          "desc": "对照BIS临时最终规则，判定产品是否属于先进计算集成电路或使用美国原产技术/软件/设备生产的外国直接产品，确认是否触发EAR许可要求。"
+          "task": "ECCN & FDP classification",
+          "desc": "Classify the AI chip and any foreign-produced direct product under the correct ECCN (e.g., 3A090/4A090) and confirm whether the FDP rule captures the item based on US-origin technology or equipment content."
         },
         {
           "phase": "技术核查",
-          "task": "FCC Part 15/18射频合规",
-          "desc": "确认无线电子产品的有意辐射体、模块认证及供应商FCC ID，确保输美前满足FCC Part 15/18要求。"
+          "task": "BIS license determination",
+          "desc": "Determine whether a BIS export license is required for the destination, end user, and end use; document any license exception (e.g., TMP, GOV) relied upon before shipment."
         },
         {
           "phase": "单证准备",
-          "task": "HTS与301条款关税映射",
-          "desc": "将产品映射至10位HTS编码，核对301条款清单及附加关税，记录原产国和价值构成。"
+          "task": "Entity List & restricted party screening",
+          "desc": "Screen the buyer, consignee, end user, and intermediate consignees against the BIS Entity List, SDN List, and other restricted party lists; retain screening records."
         },
         {
           "phase": "单证准备",
-          "task": "BIS/实体清单筛查包",
-          "desc": "对交易方进行受限方和出口管制筛查，保留受控半导体的最终用户和最终用途声明。"
+          "task": "End-use / end-user statement",
+          "desc": "Obtain and retain a signed end-use and end-user statement confirming the chips will not be used for prohibited military, surveillance, or weapons-of-mass-destruction applications."
         },
         {
           "phase": "单证准备",
-          "task": "BIS许可申请与归档",
-          "desc": "如触发许可要求，向BIS提交许可申请并归档技术参数、交易链条和合规记录，确保可追溯。"
+          "task": "HTS & Section 301 tariff mapping",
+          "desc": "Map the 10-digit HTS line against Section 301 lists and additional duties; document country of origin and value build-up for customs filing."
+        },
+        {
+          "phase": "单证准备",
+          "task": "FCC Part 15 / Part 18 conformity",
+          "desc": "Confirm intentional radiators, modular approvals, and supplier FCC IDs for wireless electronics before US entry."
         }
       ],
       "source_url": "https://www.federalregister.gov/",
       "pipeline_source": "bis",
-      "fetched_at": "2026-12-29T01:36:05.996239+00:00"
+      "fetched_at": "2026-12-29T23:14:03.655069+00:00"
     }
   ]
 }
